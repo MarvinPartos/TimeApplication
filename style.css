@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+#timer {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 20px 0;
+    color: #333;
+}
+
+#status {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.buttons button {
+    padding: 12px 20px;
+    margin: 5px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#startBtn {
+    background-color: #28a745;
+    color: white;
+}
+
+#pauseBtn {
+    background-color: #ffc107;
+    color: black;
+}
+
+#resetBtn {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Hover Effects */
+#startBtn:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+#pauseBtn:hover {
+    background-color: #e0a800;
+    transform: scale(1.05);
+}
+
+#resetBtn:hover {
+    background-color: #c82333;
+    transform: scale(1.05);
+}
+
+.shortcut-info {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #666;
+}
